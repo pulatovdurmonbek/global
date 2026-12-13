@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#111516">
+  <title>Turkic Conquerors — Temuriylar yurishlari</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/index-CA_lhRgs.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DL-dMsUc.css">
+</head>
+<body class="in-menu">
+  <div id="app"></div>
+  <div id="tags"></div>
+
+  <!-- MENYU -->
+  <div id="menu">
+    <header id="menuTop"></header>
+    <main id="menuBody"></main>
+    <nav id="menuNav"></nav>
+  </div>
+
+  <!-- JANG EKRANI -->
+  <div id="hud" class="hide">
+    <header class="top">
+      <button class="icon" data-act="exit" title="Chiqish">✕</button>
+      <div class="hmis"><b id="misTitle"></b><span id="objText"></span><em id="objStatus"></em></div>
+      <div class="side">
+        <div class="counts"><span class="s0">⚔ <b id="cOwn">0</b></span><span class="s1"><b id="cFoe">0</b> ⚔</span></div>
+        <div class="forces"><div class="bar s0"><i id="str0"></i></div><span id="clock"></span><div class="bar s1"><i id="str1"></i></div></div>
+      </div>
+    </header>
+    <div id="msg"></div>
+    <div id="card" class="card hide"></div>
+    <footer class="bottom">
+      <div id="units"></div>
+      <div class="actions">
+        <button data-act="allin" title="Butun qo'shin hujumga">⚔⚔</button>
+        <button id="btnMain" class="main" data-act="main">Jangni boshlash</button>
+        <button id="btnSpeed" data-act="speed">×1</button>
+      </div>
+    </footer>
+  </div>
+
+  <div id="modal" class="hide"></div>
+  <div id="toast"></div>
+  <div id="loading"><div class="emblem"></div><b>TURKIC CONQUERORS</b><div class="bar"><i></i></div><span class="txt">Yuklanmoqda…</span></div>
+</body>
+</html>
