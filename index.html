@@ -48,5 +48,9 @@
   <div id="modal" class="hide"></div>
   <div id="toast"></div>
   <div id="loading"><div class="emblem"></div><b>TURKIC CONQUERORS</b><div class="bar"><i></i></div><span class="txt">Yuklanmoqda…</span></div>
+<script>
+/* XX asr urushlari bo'limi: bosh sahifa va "Buyuk janglar"ga kirish kartasi */
+(()=>{const m=document.getElementById('menuBody');const qosh=()=>{if(m.querySelector('.xxu'))return;const k=m.querySelector('.ep-home');if(!k)return;const b=document.createElement('button');b.className='ep-home xxu';b.innerHTML='<span class="por"><img src="portret/xx.webp" alt=""></span><div><b>XX asr urushlari</b><span>Samolyot, tank, kema va vertolyotni o‘zingiz boshqaring: 1914–1975 yillar.</span></div>';b.onclick=(e)=>{e.stopPropagation();location.href='urush/'};k.before(b)};new MutationObserver(qosh).observe(m,{childList:true});qosh()})();
+</script>
 </body>
 </html>
